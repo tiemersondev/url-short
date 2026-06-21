@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-primary {
+    @apply bg-cyan-primary text-white font-bold rounded-full px-8 py-3
+           hover:bg-cyan-light transition-colors duration-200
+           focus:outline-none focus:ring-2 focus:ring-cyan-primary focus:ring-offset-2
+           inline-block text-center;
+  }
+
+  .btn-primary-square {
+    @apply bg-cyan-primary text-white font-bold rounded-lg px-8 py-3
+           hover:bg-cyan-light transition-colors duration-200
+           focus:outline-none focus:ring-2 focus:ring-cyan-primary focus:ring-offset-2;
+  }
+
+  .nav-link {
+    @apply text-gray-muted font-bold text-sm hover:text-gray-heading
+           transition-colors duration-200 focus:outline-none;
+  }
+}
+
+html {
+  font-size: 18px;
+}
+
+body {
+  @apply font-poppins antialiased bg-white text-gray-heading;
+}
